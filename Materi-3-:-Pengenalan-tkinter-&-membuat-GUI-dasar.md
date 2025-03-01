@@ -98,9 +98,13 @@ root.mainloop()
 
 ### 5. Kesimpulan
 Hari ini kita telah belajar: 
+
 ✅ Dasar-dasar Tkinter untuk membuat antarmuka GUI 
+
 ✅ Membuat form input untuk mencatat pemasukan dan pengeluaran 
+
 ✅ Menampilkan transaksi dalam Listbox
+
 Pada pertemuan berikutnya, kita akan belajar tentang menyimpan data transaksi ke dalam file dan membaca kembali saat aplikasi dijalankan!
 
 **🚀Tugas**: Implementasikan salah satu latihan di atas dan uji coba programnya!
