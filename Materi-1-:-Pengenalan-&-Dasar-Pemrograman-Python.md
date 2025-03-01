@@ -144,10 +144,10 @@ print("Terima kasih telah menggunakan kalkulator keuangan!")
 
 ### 7. Kesimpulan
 Hari ini kita telah belajar: 
-- [x] Dasar-dasar Python: variabel, tipe data, operator 
-- [x] Struktur kontrol: if-else, for, while 
-- [x] Cara membuat fungsi 
-- [x] Program sederhana untuk menghitung saldo keuangan
+✅ Dasar-dasar Python: variabel, tipe data, operator 
+✅ Struktur kontrol: if-else, for, while 
+✅ Cara membuat fungsi 
+✅ Program sederhana untuk menghitung saldo keuangan
 
 Pada pertemuan berikutnya, kita akan belajar tentang struktur data Python dan cara menyimpan data transaksi!
 **🚀Tugas** : Modifikasi program kalkulator keuangan dengan menambahkan validasi input.
