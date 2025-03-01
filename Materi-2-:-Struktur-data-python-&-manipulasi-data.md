@@ -103,10 +103,15 @@ print("Terima kasih telah menggunakan pencatat keuangan!")
 ### 
 5. Kesimpulan
 Hari ini kita telah belajar: 
+
 ✅ List dan Dictionary dalam Python 
+
 ✅ Menyimpan dan mengelola transaksi dalam struktur data 
+
 ✅ Membuat program pencatat transaksi keuangan sederhana
+
 Pada pertemuan berikutnya, kita akan belajar tentang GUI dengan Tkinter untuk menampilkan transaksi dalam tampilan grafis!
+
 **🚀Tugas**: Modifikasi program pencatat keuangan dengan menambahkan fitur penghapusan transaksi.
 
 
