@@ -154,4 +154,5 @@ Hari ini kita telah belajar:
 ✅ Program sederhana untuk menghitung saldo keuangan
 
 Pada pertemuan berikutnya, kita akan belajar tentang struktur data Python dan cara menyimpan data transaksi!
-**🚀Tugas** : Modifikasi program kalkulator keuangan dengan menambahkan validasi input.
+
+**🚀Tugas: Modifikasi program kalkulator keuangan dengan menambahkan validasi input.**
