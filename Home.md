@@ -34,11 +34,27 @@ Tujuan pembelajaran pada modul ini agar peserta dapat membuat dashboard keuangan
 
 ### Materi 5 : Menyimpan & mengelola data dengan SQLite
 
+- Pengenalan SQLite
+- Membuat Program Lengkap dengan SQLite
+- Penjelasan Program
+
 ### Materi 6 : Menampilkan grafik keuangan dengan matplotlib
+
+- Pengenalan Visualisasi Data dengan Matplotlib
+- Membuat Program Lengkap dengan Tkinter dan Matplotlib
+- Penjelasan Program
 
 ### Materi 7 : Improvement & modifikasi dashboard
 
+- Evaluasi Dashboard yang Sudah Dibuat
+- Modifikasi & Peningkatan Fitur
+- Latihan
+
 ### Challenge & problem solving session
+
+- Evaluasi dan Debugging Program
+- Studi Kasus dan Penyelesaian Masalah
+- Latihan Mandiri
 
 
 
