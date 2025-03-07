@@ -155,27 +155,3 @@ Hari ini kita telah belajar:
 
 Pada pertemuan berikutnya, kita akan belajar tentang struktur data Python dan cara menyimpan data transaksi!
 **🚀Tugas** : Modifikasi program kalkulator keuangan dengan menambahkan validasi input.
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
