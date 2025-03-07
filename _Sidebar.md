@@ -5,6 +5,8 @@ Daftar Materi Dashboard Keuangan
 - [Materi 2 : Struktur Data Python & Manipulasi Data](https://github.com/coderosurabaya/dashboard-keuangan/wiki/Materi-2-:-Struktur-data-python-&-manipulasi-data)
 - [Materi 3 : Pengenalan Tkinter & Membuat GUI Dasar](https://github.com/coderosurabaya/dashboard-keuangan/wiki/Materi-3-:-Pengenalan-tkinter-&-membuat-GUI-dasar)
 - [Materi 4 : Menampilkan Daftar Transaksi dalam Tabel dengan Fitur CRUD](https://github.com/coderosurabaya/dashboard-keuangan/wiki/Materi-4)
-- to be continued
-
+- [Materi 5 : Menyimpan Transaksi Keuangan dalam Database SQLite]
+- [Materi 6 : Menampilkan Grafik Pemasukan vs Pengeluaran dalam Dashboard]
+- [Materi 7 : Improvement & Modifikasi Dashboard]
+- [Materi 8 : Sesi Latihan & Problem Solving]
 
