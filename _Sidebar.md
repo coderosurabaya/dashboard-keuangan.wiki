@@ -7,6 +7,6 @@ Daftar Materi Dashboard Keuangan
 - [Materi 4 : Menampilkan Daftar Transaksi dalam Tabel dengan Fitur CRUD](https://github.com/coderosurabaya/dashboard-keuangan/wiki/Materi-4-Menampilkan-Daftar-Transaksi-dalam-Tabel-dengan-Fitur-Tambah-Hapus-Edit)
 - [Materi 5 : Menyimpan Transaksi Keuangan dalam Database SQLite](https://github.com/coderosurabaya/dashboard-keuangan/wiki/Materi-5-:-Menyimpan-Transaksi-Keuangan-dalam-Database-SQLite)
 - [Materi 6 : Menampilkan Grafik Pemasukan vs Pengeluaran dalam Dashboard](https://github.com/coderosurabaya/dashboard-keuangan/wiki/Materi-6-:-Menampilkan-Grafik-Pemasukan-vs-Pengeluaran-dalam-Dashboard)
-- [Materi 7 : Improvement & Modifikasi Dashboard]()
-- [Challenge & problem solving session]()
+- [Materi 7 : Improvement & Modifikasi Dashboard](https://github.com/coderosurabaya/dashboard-keuangan/wiki/Materi-7-:-Improvement-&-modifikasi-dashboard)
+- [Challenge & problem solving session](https://github.com/coderosurabaya/dashboard-keuangan/wiki/Challenge-&-problem-solving-session)
 
