@@ -28,6 +28,10 @@ Tujuan pembelajaran pada modul ini agar peserta dapat membuat dashboard keuangan
 
 ### Materi 4 : Menampilkan data dengan tkinter treeview (tabel)
 
+- Pengenalan Treeview
+- Membuat Program Lengkap dengan Fitur CRUD
+- Penjelasan Program
+
 ### Materi 5 : Menyimpan & mengelola data dengan SQLite
 
 ### Materi 6 : Menampilkan grafik keuangan dengan matplotlib
